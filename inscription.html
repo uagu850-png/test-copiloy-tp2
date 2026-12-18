@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA - Inscription</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fa-solid fa-robot me-2"></i>TECHNOVA
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechnova"
+        aria-controls="navbarTechnova" aria-expanded="false" aria-label="Basculer la navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarTechnova">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="activites.html">Activités</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="inscription.html">Inscription</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="credits.html">Crédits et licences</a>
+          </li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <a class="btn btn-outline-light btn-sm" href="membres/">
+            <i class="fa-solid fa-users me-1"></i>Membres
+          </a>
+          <a class="btn btn-warning btn-sm" href="bureau/">
+            <i class="fa-solid fa-shield-halved me-1"></i>Bureau
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5 pt-3">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <h1 class="mb-3">Inscription à TECHNOVA</h1>
+        <p class="lead mb-4">Remplis ce formulaire pour rejoindre le club de robotique pour la session.</p>
+
+         <form id="formInscription" method="post" action="api/disponibilite.php"></form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="prenom" class="form-label">Prénom *</label>
+              <input type="text" class="form-control" id="prenom" name="prenom" required>
+            </div>
+
+            <div class="col-md-6">
+              <label for="nom" class="form-label">Nom *</label>
+              <input type="text" class="form-control" id="nom" name="nom" required>
+            </div>
+
+            <div class="col-12">
+              <label for="courriel" class="form-label">Adresse courriel UQAR *</label>
+              <input type="email" class="form-control" id="courriel" name="courriel" placeholder="prenom.nom@uqar.ca" required>
+            </div>
+
+            <div class="col-12">
+              <label for="pseudo" class="form-label">Pseudo *</label>
+              <input type="text" class="form-control" id="pseudo" name="pseudo" required>
+              <small id="pseudo-feedback" class="d-block mt-1"></small>
+            </div>
+
+            <div class="col-md-6">
+              <label for="programme" class="form-label">Programme d'études *</label>
+              <select class="form-select" id="programme" name="programme" required>
+                <option value="" selected disabled>Choisir un programme...</option>
+                <option value="informatique">Informatique</option>
+                <option value="genie">Génie mécanique / électrique</option>
+                <option value="autre">Autre programme</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label for="interet" class="form-label">Domaine d'intérêt *</label>
+              <select class="form-select" id="interet" name="interet" required>
+                <option value="" selected disabled>Choisir un atelier...</option>
+                <option value="robotique">Robotique mobile</option>
+                <option value="embarque">Systèmes embarqués</option>
+                <option value="competition">Défis et compétitions</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label for="message" class="form-label">Motivation ou expérience (optionnel)</label>
+              <textarea class="form-control" id="message" name="message" rows="3" placeholder="Parle-nous brièvement de tes intérêts..."></textarea>
+            </div>
+
+            <div class="col-12">
+              <div class="form-check">
+                 <input class="form-check-input" type="checkbox" id="conditions" name="conditions" value="oui" required>
+                <label class="form-check-label" for="conditions">
+                  J'accepte le règlement interne du club TECHNOVA. *
+                </label>
+              </div>
+            </div>
+
+            <div class="col-12 mt-4">
+              <button type="submit" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-paper-plane me-2"></i>Envoyer ma demande
+              </button>
+            </div>
+          </div>
+
+          <div id="resultat-inscription" class="d-none" role="alert"></div>
+        </form>
+      </div>
+
+      <div class="col-lg-5">
+        <img src="images/robotique-mobile.svg" alt="Illustration vectorielle originale d'un robot du club TECHNOVA" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

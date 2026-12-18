@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Défi robotique</title>
+  <desc id="desc">Illustration originale d'un robot et d'un trophée de compétition.</desc>
+  <rect width="800" height="500" rx="28" fill="#fff2dc"/>
+  <path d="M0 384h800v116H0z" fill="#f5d9ae"/>
+  <path d="M112 352h576" stroke="#d7a665" stroke-width="10" stroke-linecap="round"/>
+  <path d="M179 102h154v36h-21v67a56 56 0 0 1-112 0v-67h-21z" fill="#e7a838"/>
+  <path d="M200 141h112v61a56 56 0 0 1-112 0z" fill="#f4c85d"/>
+  <path d="M179 124h-38v27a55 55 0 0 0 55 55M333 124h38v27a55 55 0 0 1-55 55" fill="none" stroke="#d58c28" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M235 256v54m42-54v54m-64 0h86v24h-86z" fill="#c57d2b"/>
+  <path d="M431 222a66 66 0 0 1 132 0v87H431z" fill="#386e91"/>
+  <rect x="448" y="207" width="98" height="73" rx="23" fill="#5b9ab2"/>
+  <circle cx="475" cy="237" r="9" fill="#fff"/>
+  <circle cx="519" cy="237" r="9" fill="#fff"/>
+  <path d="M477 260q20 16 40 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M430 280h134l26 34H404z" fill="#26465c"/>
+  <circle cx="438" cy="333" r="25" fill="#263e4d"/>
+  <circle cx="556" cy="333" r="25" fill="#263e4d"/>
+  <path d="m640 122 10 22 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z" fill="#e7a838"/>
+</svg>

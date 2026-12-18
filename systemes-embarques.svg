@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Systèmes embarqués</title>
+  <desc id="desc">Illustration originale d'un circuit imprimé et d'un microcontrôleur.</desc>
+  <rect width="800" height="500" rx="28" fill="#102c43"/>
+  <path d="M0 382h800v118H0z" fill="#173c53"/>
+  <rect x="192" y="112" width="416" height="274" rx="30" fill="#188c84" stroke="#67d1b3" stroke-width="9"/>
+  <path d="M240 160h82v54h-82zM478 160h82v54h-82zM242 294h90v48h-90zM466 294h95v48h-95z" fill="#0f655f"/>
+  <path d="M322 187h44v42h40M478 187h-40v42h-32M332 318h60v-42h26M466 318h-55v-42h-15" fill="none" stroke="#e3c765" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="358" y="204" width="122" height="104" rx="12" fill="#19384b" stroke="#e3c765" stroke-width="8"/>
+  <path d="M379 191v13m26-13v13m26-13v13m26-13v13M379 308v13m26-13v13m26-13v13m26-13v13M345 225h13m-13 25h13m-13 25h13m-13 25h13M480 225h13m-13 25h13m-13 25h13m-13 25h13" stroke="#e3c765" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="282" cy="184" r="12" fill="#bcead9"/>
+  <circle cx="522" cy="318" r="12" fill="#bcead9"/>
+  <circle cx="289" cy="320" r="10" fill="#f3b84b"/>
+  <circle cx="530" cy="184" r="10" fill="#f3b84b"/>
+  <path d="M160 411h480" stroke="#4d7f91" stroke-width="10" stroke-linecap="round"/>
+</svg>

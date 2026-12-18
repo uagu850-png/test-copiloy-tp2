@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Robot mobile TECHNOVA</title>
+  <desc id="desc">Illustration originale d'un petit robot autonome dans un atelier.</desc>
+  <rect width="800" height="500" rx="28" fill="#e8f4fa"/>
+  <path d="M0 390h800v110H0z" fill="#d2e8f1"/>
+  <path d="M85 115h210v180H85z" fill="#fff" stroke="#bfd8e3" stroke-width="8" rx="18"/>
+  <path d="M115 155h145M115 190h105M115 225h130" stroke="#a2c6d5" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="640" cy="145" r="52" fill="#c6e8df"/>
+  <path d="M640 111v68M606 145h68M616 121l48 48M664 121l-48 48" stroke="#31836e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M306 232a94 94 0 0 1 188 0v103H306z" fill="#177b92"/>
+  <rect x="330" y="214" width="140" height="104" rx="34" fill="#28a6b8"/>
+  <rect x="354" y="244" width="28" height="28" rx="14" fill="#eafffb"/>
+  <rect x="418" y="244" width="28" height="28" rx="14" fill="#eafffb"/>
+  <path d="M374 290q26 22 52 0" fill="none" stroke="#eafffb" stroke-width="8" stroke-linecap="round"/>
+  <path d="M400 214v-40" stroke="#177b92" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="400" cy="160" r="18" fill="#f3b84b"/>
+  <path d="M320 318h160l35 45H285z" fill="#145568"/>
+  <circle cx="325" cy="370" r="34" fill="#263e4d"/>
+  <circle cx="325" cy="370" r="14" fill="#93b9c5"/>
+  <circle cx="475" cy="370" r="34" fill="#263e4d"/>
+  <circle cx="475" cy="370" r="14" fill="#93b9c5"/>
+  <path d="M250 401h300" stroke="#91b9c8" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Microcontrôleur et capteurs</title>
+  <desc id="desc">Illustration originale d'une carte de prototypage reliée à des capteurs.</desc>
+  <rect width="800" height="500" rx="28" fill="#eaf4e9"/>
+  <path d="M0 385h800v115H0z" fill="#d3e6d3"/>
+  <rect x="242" y="126" width="318" height="250" rx="28" fill="#398a63" stroke="#246b4a" stroke-width="10"/>
+  <rect x="337" y="190" width="128" height="116" rx="12" fill="#183f50" stroke="#d8c566" stroke-width="8"/>
+  <path d="M354 177v13m31-13v13m31-13v13m31-13v13m-93 116v13m31-13v13m31-13v13m31-13v13M324 208h13m-13 32h13m-13 32h13m-13 32h13m128-96h13m-13 32h13m-13 32h13m-13 32h13" stroke="#d8c566" stroke-width="7" stroke-linecap="round"/>
+  <path d="M337 234h-78v-60h-65m271 60h85v-58h61M337 270h-87v61h-55m270-61h70v60h74" fill="none" stroke="#e8c85b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="177" cy="174" r="25" fill="#e9a845"/>
+  <path d="M177 139v-21m-35 56h-21m91 0h21" stroke="#c8892e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="655" cy="174" r="27" fill="#5ca3c1"/>
+  <path d="M655 135v-21m-39 60h-22m100 0h-22" stroke="#347d9b" stroke-width="8" stroke-linecap="round"/>
+  <rect x="150" y="306" width="42" height="42" rx="8" fill="#d66e4b"/>
+  <path d="M171 306v-18m-21 39h-18m60 0h18" stroke="#b65639" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="652" cy="330" r="24" fill="#8f78b9"/>
+  <path d="M652 294v-18m-36 54h-18m90 0h-18" stroke="#6b5794" stroke-width="7" stroke-linecap="round"/>
+</svg>

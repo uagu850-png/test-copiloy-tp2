@@ -1,0 +1,5 @@
+AuthType Basic
+AuthName "Zone reservee aux membres - TECHNOVA"
+AuthUserFile "C:/xampp/htdocs/club/.htpasswd"
+AuthGroupFile "C:/xampp/htdocs/club/.htgroup"
+Require group membres bureau

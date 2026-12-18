@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Conception et impression 3D</title>
+  <desc id="desc">Illustration originale d'une imprimante 3D et d'un petit objet cubique.</desc>
+  <rect width="800" height="500" rx="28" fill="#f0edfa"/>
+  <path d="M0 388h800v112H0z" fill="#ded8f0"/>
+  <rect x="132" y="92" width="322" height="290" rx="20" fill="#fff" stroke="#aaa0cf" stroke-width="10"/>
+  <path d="M177 135h230v188H177z" fill="#e7e2f4"/>
+  <path d="M177 135h230" stroke="#7869a9" stroke-width="12"/>
+  <path d="M207 156v46h174v-46" fill="none" stroke="#7869a9" stroke-width="10" stroke-linecap="round"/>
+  <path d="M284 202h28v48h-28z" fill="#ef9b52"/>
+  <path d="M269 250h58l25 54h-108z" fill="#57a9a0"/>
+  <path d="M239 304h116" stroke="#36857d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="207" cy="350" r="10" fill="#7869a9"/>
+  <circle cx="381" cy="350" r="10" fill="#7869a9"/>
+  <path d="M521 226 631 164l111 62-111 63z" fill="#8c7cc2"/>
+  <path d="M521 226v120l110 64V289z" fill="#65559b"/>
+  <path d="M742 226v120l-111 64V289z" fill="#b3a5dc"/>
+  <path d="m631 164 0 125m-110-63 110 63 111-63" fill="none" stroke="#e9e3ff" stroke-width="7"/>
+  <path d="M498 415h263" stroke="#b8afd8" stroke-width="9" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Vision par ordinateur</title>
+  <desc id="desc">Illustration originale d'une caméra détectant un objet dans son champ visuel.</desc>
+  <rect width="800" height="500" rx="28" fill="#e8f2f7"/>
+  <path d="M0 386h800v114H0z" fill="#d1e4ed"/>
+  <rect x="100" y="99" width="600" height="278" rx="24" fill="#18394f"/>
+  <rect x="122" y="121" width="556" height="234" rx="14" fill="#d9eff0"/>
+  <path d="M140 180h520M140 230h520M140 280h520M220 137v204m100-204v204m100-204v204m100-204v204m100-204v204" stroke="#b6d6d7" stroke-width="3"/>
+  <circle cx="401" cy="238" r="75" fill="#fff" stroke="#438fa1" stroke-width="10"/>
+  <circle cx="401" cy="238" r="43" fill="#29667a"/>
+  <circle cx="401" cy="238" r="18" fill="#bce6e5"/>
+  <path d="M315 151h-35v36m207-36h35v36M315 324h-35v-36m207 36h35v-36" fill="none" stroke="#e09b45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M365 378v38m72-38v38m-123 0h174" stroke="#18394f" stroke-width="14" stroke-linecap="round"/>
+  <rect x="178" y="158" width="52" height="38" rx="8" fill="#e8b65b"/>
+  <path d="M183 176h42" stroke="#996b23" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="610" cy="312" r="18" fill="#54a695"/>
+  <path d="M592 312h36m-18-18v36" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>

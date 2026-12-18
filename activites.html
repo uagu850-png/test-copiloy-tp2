@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA - Activités</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fa-solid fa-robot me-2" aria-hidden="true"></i>TECHNOVA
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechnova"
+        aria-controls="navbarTechnova" aria-expanded="false" aria-label="Basculer la navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarTechnova">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="activites.html">Activités</a></li>
+          <li class="nav-item"><a class="nav-link" href="inscription.html">Inscription</a></li>
+          <li class="nav-item"><a class="nav-link" href="credits.html">Crédits et licences</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a class="btn btn-outline-light btn-sm" href="membres/"><i class="fa-solid fa-users me-1" aria-hidden="true"></i>Membres</a>
+          <a class="btn btn-warning btn-sm" href="bureau/"><i class="fa-solid fa-shield-halved me-1" aria-hidden="true"></i>Bureau</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="mb-3">Activités de TECHNOVA</h1>
+    <p class="lead mb-4">Découvre nos ateliers pratiques, projets robotiques et défis techniques.</p>
+
+    <section class="mb-5" aria-labelledby="titre-recherche">
+      <h2 class="h4" id="titre-recherche">Rechercher une activité</h2>
+      <label class="form-label" for="recherche-suggestion">Nom d'une activité ou d'un événement</label>
+      <input class="form-control" type="search" id="recherche-suggestion" name="q"
+        autocomplete="off" aria-controls="liste-suggestions" aria-autocomplete="list">
+      <ul class="list-group mt-2" id="liste-suggestions" role="listbox" aria-live="polite" hidden></ul>
+    </section>
+
+    <p class="text-muted">Horaire fictif, donné à titre indicatif.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/robotique-mobile.svg" class="card-img-top" alt="Illustration originale de robotique mobile">
+          <div class="card-body">
+            <h2 class="h5 card-title">Robotique mobile</h2>
+            <p class="card-text">Assemblage de châssis, moteurs et capteurs, puis découverte de la navigation autonome.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> lundi, 17 h à 19 h</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/systemes-embarques.svg" class="card-img-top" alt="Illustration originale d'un circuit embarqué">
+          <div class="card-body">
+            <h2 class="h5 card-title">Systèmes embarqués</h2>
+            <p class="card-text">Initiation aux microcontrôleurs, aux capteurs intelligents et à l'automatisation.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> mardi, 16 h à 18 h</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/competition.svg" class="card-img-top" alt="Illustration originale d'une compétition robotique">
+          <div class="card-body">
+            <h2 class="h5 card-title">Défis et compétitions</h2>
+            <p class="card-text">Préparation aux défis inter-clubs, aux prototypes et aux démonstrations.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> mercredi, 18 h à 20 h</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/arduino-capteurs.svg" class="card-img-top" alt="Illustration originale d'une carte à microcontrôleur et de capteurs">
+          <div class="card-body">
+            <h2 class="h5 card-title">Arduino et capteurs</h2>
+            <p class="card-text">Programmer une carte Arduino et exploiter des capteurs dans un petit projet.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> jeudi, 16 h à 18 h</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/impression-3d.svg" class="card-img-top" alt="Illustration originale d'un objet conçu en trois dimensions">
+          <div class="card-body">
+            <h2 class="h5 card-title">Conception et impression 3D</h2>
+            <p class="card-text">Modélisation de pièces simples et préparation d'un prototype imprimable.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> vendredi, 14 h à 16 h</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img src="images/vision-ordinateur.svg" class="card-img-top" alt="Illustration originale de vision par ordinateur">
+          <div class="card-body">
+            <h2 class="h5 card-title">Vision par ordinateur</h2>
+            <p class="card-text">Découvrir le traitement d'images et la détection d'objets pour un robot.</p>
+            <p class="card-text mb-0"><strong>Jour et heure :</strong> samedi, 10 h à 12 h</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
