@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TECHNOVA - Activités</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -40,73 +40,49 @@
     <section class="mb-5" aria-labelledby="titre-recherche">
       <h2 class="h4" id="titre-recherche">Rechercher une activité</h2>
       <label class="form-label" for="recherche-suggestion">Nom d'une activité ou d'un événement</label>
-      <input class="form-control" type="search" id="recherche-suggestion" name="q"
-        autocomplete="off" aria-controls="liste-suggestions" aria-autocomplete="list">
+      <input class="form-control" type="search" id="recherche-suggestion" autocomplete="off"
+        aria-controls="liste-suggestions" aria-autocomplete="list">
       <ul class="list-group mt-2" id="liste-suggestions" role="listbox" aria-live="polite" hidden></ul>
     </section>
 
     <p class="text-muted">Horaire fictif, donné à titre indicatif.</p>
     <div class="row g-4">
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/robotique-mobile.svg" class="card-img-top" alt="Illustration originale de robotique mobile">
-          <div class="card-body">
-            <h2 class="h5 card-title">Robotique mobile</h2>
-            <p class="card-text">Assemblage de châssis, moteurs et capteurs, puis découverte de la navigation autonome.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> lundi, 17 h à 19 h</p>
-          </div>
-        </article>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/systemes-embarques.svg" class="card-img-top" alt="Illustration originale d'un circuit embarqué">
-          <div class="card-body">
-            <h2 class="h5 card-title">Systèmes embarqués</h2>
-            <p class="card-text">Initiation aux microcontrôleurs, aux capteurs intelligents et à l'automatisation.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> mardi, 16 h à 18 h</p>
-          </div>
-        </article>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/competition.svg" class="card-img-top" alt="Illustration originale d'une compétition robotique">
-          <div class="card-body">
-            <h2 class="h5 card-title">Défis et compétitions</h2>
-            <p class="card-text">Préparation aux défis inter-clubs, aux prototypes et aux démonstrations.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> mercredi, 18 h à 20 h</p>
-          </div>
-        </article>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/arduino-capteurs.svg" class="card-img-top" alt="Illustration originale d'une carte à microcontrôleur et de capteurs">
-          <div class="card-body">
-            <h2 class="h5 card-title">Arduino et capteurs</h2>
-            <p class="card-text">Programmer une carte Arduino et exploiter des capteurs dans un petit projet.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> jeudi, 16 h à 18 h</p>
-          </div>
-        </article>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/impression-3d.svg" class="card-img-top" alt="Illustration originale d'un objet conçu en trois dimensions">
-          <div class="card-body">
-            <h2 class="h5 card-title">Conception et impression 3D</h2>
-            <p class="card-text">Modélisation de pièces simples et préparation d'un prototype imprimable.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> vendredi, 14 h à 16 h</p>
-          </div>
-        </article>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <article class="card h-100 shadow-sm">
-          <img src="images/vision-ordinateur.svg" class="card-img-top" alt="Illustration originale de vision par ordinateur">
-          <div class="card-body">
-            <h2 class="h5 card-title">Vision par ordinateur</h2>
-            <p class="card-text">Découvrir le traitement d'images et la détection d'objets pour un robot.</p>
-            <p class="card-text mb-0"><strong>Jour et heure :</strong> samedi, 10 h à 12 h</p>
-          </div>
-        </article>
-      </div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/robotique-mobile.svg" class="card-img-top" alt="Robot mobile">
+        <div class="card-body"><h2 class="h5 card-title">Robotique mobile</h2>
+          <p class="card-text">Assemblage de châssis, moteurs et capteurs, puis découverte de la navigation autonome.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> lundi, 17 h à 19 h</p></div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/systemes-embarques.svg" class="card-img-top" alt="Circuit de système embarqué">
+        <div class="card-body"><h2 class="h5 card-title">Systèmes embarqués</h2>
+          <p class="card-text">Initiation aux microcontrôleurs, aux capteurs intelligents et à l'automatisation.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> mardi, 16 h à 18 h</p></div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/competition.svg" class="card-img-top" alt="Compétition robotique">
+        <div class="card-body"><h2 class="h5 card-title">Défis et compétitions</h2>
+          <p class="card-text">Préparation aux défis inter-clubs, aux prototypes et aux démonstrations.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> mercredi, 18 h à 20 h</p></div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/arduino-capteurs.svg" class="card-img-top" alt="Carte à microcontrôleur et capteurs">
+        <div class="card-body"><h2 class="h5 card-title">Arduino et capteurs</h2>
+          <p class="card-text">Programmer une carte Arduino et exploiter des capteurs dans un petit projet.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> jeudi, 16 h à 18 h</p></div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/impression-3d.svg" class="card-img-top" alt="Objet conçu en trois dimensions">
+        <div class="card-body"><h2 class="h5 card-title">Conception et impression 3D</h2>
+          <p class="card-text">Modélisation de pièces simples et préparation d'un prototype imprimable.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> vendredi, 14 h à 16 h</p></div>
+      </article></div>
+      <div class="col-md-6 col-lg-4"><article class="card h-100 shadow-sm">
+        <img src="images/vision-ordinateur.svg" class="card-img-top" alt="Vision par ordinateur">
+        <div class="card-body"><h2 class="h5 card-title">Vision par ordinateur</h2>
+          <p class="card-text">Découvrir le traitement d'images et la détection d'objets pour un robot.</p>
+          <p class="mb-0"><strong>Jour et heure :</strong> samedi, 10 h à 12 h</p></div>
+      </article></div>
     </div>
   </main>
 

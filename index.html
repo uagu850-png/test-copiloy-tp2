@@ -1,77 +1,54 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TECHNOVA-Accueil</title>
-    <!-- Bootstrap 5 CSS -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
-<!-- Font Awesome CSS -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<!-- Ton fichier CSS -->
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TECHNOVA - Accueil</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html">
-        <i class="fa-solid fa-robot me-2"></i>TECHNOVA
+        <i class="fa-solid fa-robot me-2" aria-hidden="true"></i>TECHNOVA
       </a>
-
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechnova"
         aria-controls="navbarTechnova" aria-expanded="false" aria-label="Basculer la navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-
       <div class="collapse navbar-collapse" id="navbarTechnova">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="activites.html">Activités</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="inscription.html">Inscription</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="credits.html">Crédits et licences</a>
-          </li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="activites.html">Activités</a></li>
+          <li class="nav-item"><a class="nav-link" href="inscription.html">Inscription</a></li>
+          <li class="nav-item"><a class="nav-link" href="credits.html">Crédits et licences</a></li>
         </ul>
-
         <div class="d-flex gap-2">
-          <a class="btn btn-outline-light btn-sm" href="membres/">
-            <i class="fa-solid fa-users me-1"></i>Membres
-          </a>
-          <a class="btn btn-warning btn-sm" href="bureau/">
-            <i class="fa-solid fa-shield-halved me-1"></i>Bureau
-          </a>
+          <a class="btn btn-outline-light btn-sm" href="membres/"><i class="fa-solid fa-users me-1" aria-hidden="true"></i>Membres</a>
+          <a class="btn btn-warning btn-sm" href="bureau/"><i class="fa-solid fa-shield-halved me-1" aria-hidden="true"></i>Bureau</a>
         </div>
       </div>
     </div>
   </nav>
+
   <main class="container my-5">
     <div class="row align-items-center g-4">
       <div class="col-lg-6">
         <h1 class="display-5 fw-bold">TECHNOVA</h1>
         <p class="lead">Bâtir la robotique de demain, une idée à la fois.</p>
-        <p>
-          Rejoins notre club étudiant pour concevoir des robots, programmer des systèmes embarqués
-          et participer à des ateliers pratiques ainsi qu'à des défis techniques tout au long de l'année.
-        </p>
+        <p>Rejoins notre club étudiant pour concevoir des robots, programmer des systèmes embarqués et participer à des ateliers pratiques ainsi qu'à des défis techniques tout au long de l'année.</p>
         <a href="inscription.html" class="btn btn-primary btn-lg mt-2">
-          <i class="fa-solid fa-user-plus me-2"></i>S'inscrire au club
+          <i class="fa-solid fa-user-plus me-2" aria-hidden="true"></i>S'inscrire au club
         </a>
       </div>
       <div class="col-lg-6">
-        <img src="images/robotique-mobile.svg" alt="Illustration vectorielle originale d'un robot mobile TECHNOVA" class="img-fluid rounded shadow">
+        <img src="images/robotique-mobile.svg" alt="Illustration d'un robot mobile de TECHNOVA" class="img-fluid rounded shadow">
       </div>
     </div>
   </main>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
-  <script src="js/app.js"></script>
-    
 </body>
 </html>
